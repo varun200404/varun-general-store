@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#800020" />
+  <title>Varun Kirana Store — Fresh Daily Ration, Spices &amp; Mohalla Delivery</title>
+  <meta
+    name="description"
+    content="Varun Kirana Store brings handpicked grains, unpolished dals, pure spices, dairy, and daily household essentials with 20-minute neighborhood delivery."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Noto+Sans+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23800020'/%3E%3Cpath d='M16 28h32l-4 22H20L16 28z' fill='%23FFF5E1'/%3E%3Cpath d='M24 28v-5a8 8 0 0 1 16 0v5' stroke='%23FFF5E1' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='39' r='4.5' fill='%23800020'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Skip to groceries</a>
+
+  <!-- Top Offer Ribbon -->
+  <div class="top-ribbon" role="region" aria-label="Store Announcements">
+    <div class="container top-ribbon__inner">
+      <span>⚡ <strong>20-Min Express Delivery</strong> in your Mohalla</span>
+      <span class="ribbon-sep ribbon-hide-sm" aria-hidden="true">•</span>
+      <span class="ribbon-hide-sm">🛍️ Free Delivery on orders above <strong>₹299</strong></span>
+      <span class="ribbon-sep" aria-hidden="true">•</span>
+      <button type="button" class="coupon-pill" data-copy-code="VARUN50" title="Click to copy coupon code">
+        Save ₹50: <strong>VARUN50</strong>
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Varun Kirana Store Home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="56" height="56" rx="16" fill="#800020" />
+            <path d="M16 28h32l-4.2 21.5a3 3 0 0 1-2.95 2.5H23.15a3 3 0 0 1-2.95-2.5L16 28Z" fill="#FFF5E1" />
+            <path d="M13 28h38" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M24 28v-4a8 8 0 0 1 16 0v4" stroke="#FFF5E1" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M32 34c3.5 0 6 2.7 6 6s-2.5 6-6 6-6-2.7-6-6 2.5-6 6-6Z" fill="#800020" />
+            <path d="M32 31.5c1.8-2.2 4.5-3 6.5-2.5-.2 2.2-1.5 4.2-4 5" stroke="#800020" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <span class="brand-name">Varun Kirana Store</span>
+          </div>
+          <span class="brand-sub" lang="hi">वरुण किराना स्टोर • शुद्ध व ताज़ा राशन</span>
+        </div>
+      </a>
+
+      <!-- Desktop Search Bar -->
+      <div class="header-search" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+          <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search atta, toor dal, desi ghee, chai, masala..."
+          aria-label="Search grocery items"
+          autocomplete="off"
+        />
+        <button type="button" id="clearSearchBtn" class="search-clear" aria-label="Clear search" hidden>✕</button>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#catalog">Groceries</a>
+        <a href="#ration-packs">Ration Packs</a>
+        <a href="#parchi">Quick Parchi</a>
+        <a href="#visit-store">Visit Store</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <div class="store-status-pill" title="Store is currently open">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Open Now</span>
+        </div>
+
+        <button type="button" id="openCartBtn" class="cart-trigger" aria-label="Open shopping basket">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 8h12l-1 11a2 2 0 0 1-2 1.8H9A2 2 0 0 1 7 19.8L6 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span class="cart-trigger-label">Basket</span>
+          <span class="cart-badge" id="headerCartCount">0</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobileMenuBtn"
+          class="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Search Row (Shown on <= 900px) -->
+    <div class="mobile-search-bar">
+      <div class="container">
+        <div class="header-search header-search--mobile" role="search">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+            <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <input
+            type="search"
+            id="mobileSearchInput"
+            class="search-input"
+            placeholder="Search atta, dal, oil, dairy, snacks..."
+            aria-label="Search grocery items on mobile"
+            autocomplete="off"
+          />
+          <button type="button" id="clearMobileSearchBtn" class="search-clear" aria-label="Clear mobile search" hidden>✕</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Down Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="#catalog" class="mobile-nav-link">🛒 Browse Groceries</a>
+      <a href="#ration-packs" class="mobile-nav-link">📦 Monthly Ration Packs</a>
+      <a href="#parchi" class="mobile-nav-link">📝 Quick Kirana Parchi</a>
+      <a href="#why-us" class="mobile-nav-link">✨ Why Varun Kirana</a>
+      <a href="#visit-store" class="mobile-nav-link">📍 Store Location &amp; Timings</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <span class="store-hours-note">Open Daily: 7:00 AM – 10:30 PM</span>
+      <a href="tel:+919876543210" class="btn btn-outline btn-sm">Call Store</a>
+    </div>
+  </div>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-badge">Est. 1998 • Trusted Mohalla Kirana</span>
+            <span class="eyebrow-live">20-Min Delivery</span>
+          </div>
+
+          <h1 class="hero-title">
+            Pure Grains, Fresh Spices &amp; Daily Ration —
+            <span class="highlight-text">Delivered Home.</span>
+          </h1>
+
+          <p class="hero-desc">
+            From chakki-fresh MP Sharbati atta and unpolished dals to morning milk, snacks, and pooja needs — shop honest kirana prices with digital weight accuracy and zero hidden fees.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#catalog" class="btn btn-primary btn-lg">
+              Shop Daily Essentials
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#parchi" class="btn btn-secondary btn-lg">
+              Write Kirana Parchi
+            </a>
+          </div>
+
+          <div class="hero-trust-strip">
+            <div class="trust-stat">
+              <strong>500+</strong>
+              <span>Daily Staples</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-stat">
+              <strong>20 Min</strong>
+              <span>Local Drop</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-stat">
+              <strong>UPI / COD</strong>
+              <span>&amp; Monthly Khata</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Spotlight Card -->
+        <div class="hero-showcase">
+          <div class="showcase-card tilt-3d" id="heroTiltCard">
+            <div class="showcase-glare" aria-hidden="true"></div>
+            <div class="showcase-badge-row">
+              <span class="tag-fresh">🔥 Morning Fresh Deal</span>
+              <span class="tag-save">Save ₹145</span>
+            </div>
+
+            <div class="showcase-illustration">
+              <img
+                src="images/hero-combo.jpg"
+                alt="Essential Kitchen Starter Combo featuring Chakki Atta, Desi Cow Ghee, Toor Dal, and Spices"
+                loading="eager"
+              />
+            </div>
+
+            <div class="showcase-body">
+              <h2 class="showcase-title">Essential Kitchen Starter Combo</h2>
+              <p class="showcase-items">MP Sharbati Atta (5 kg) + Unpolished Toor Dal (1 kg) + Pure Cow Ghee (500 ml) + Haldi &amp; Mirch Pack</p>
+              <div class="showcase-footer">
+                <div class="price-stack">
+                  <span class="price-now">₹649</span>
+                  <span class="price-mrp">₹794</span>
+                </div>
+                <button type="button" class="btn btn-primary" id="addHeroComboBtn">
+                  + Add Combo
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Delivery Pin Check -->
+          <div class="pincode-card">
+            <div class="pincode-icon" aria-hidden="true">🛵</div>
+            <div class="pincode-content">
+              <label for="localityInput" class="pincode-label">Check 20-Min Delivery Availability</label>
+              <form id="deliveryCheckForm" class="pincode-form">
+                <input
+                  type="text"
+                  id="localityInput"
+                  placeholder="Enter sector, street or pin (e.g. 110001)"
+                  aria-label="Enter locality or pincode"
+                />
+                <button type="submit" class="btn btn-sm btn-dark">Check</button>
+              </form>
+              <p id="deliveryCheckResult" class="pincode-result" aria-live="polite">
+                Delivering across Shastri Nagar, Patel Chowk &amp; nearby 4 km.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Big 3D Promotional Banner Slider -->
+    <section class="mega-slider-section" aria-label="Featured Store Offers">
+      <div class="container">
+        <div class="mega-slider" id="megaBannerSlider">
+          <div class="mega-slides-track" id="megaSlidesTrack">
+            <!-- Slide 1 -->
+            <article class="mega-slide mega-slide--burgundy">
+              <div class="mega-slide-copy">
+                <span class="mega-pill">🌾 New Harvest Arrivals</span>
+                <h2>Grand Mohalla Ration Mela — Save Up to 22%</h2>
+                <p>Chakki-milled MP Sharbati Atta, aged Royal Basmati &amp; unpolished farm dals packed fresh daily.</p>
+                <div class="mega-actions">
+                  <a href="#ration-packs" class="btn btn-cream btn-lg">Explore Ration Packs →</a>
+                  <button type="button" class="btn btn-glass" data-jump-cat="grains">Shop Grains</button>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="images/atta-sharbati.jpg" alt="" />
+                  <span class="float-3d-tag">MP Sharbati</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="images/basmati-rice.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="mega-slide mega-slide--cream">
+              <div class="mega-slide-copy">
+                <span class="mega-pill mega-pill--burgundy">🫙 Purity Guaranteed</span>
+                <h2>Bilona A2 Cow Ghee &amp; Cold-Pressed Oils</h2>
+                <p>Aromatic granular desi ghee, kachi ghani mustard oil, and vibrant Kashmiri mirch &amp; Salem haldi.</p>
+                <div class="mega-actions">
+                  <button type="button" class="btn btn-primary btn-lg" data-jump-cat="oils">Shop Oils &amp; Ghee →</button>
+                  <button type="button" class="btn btn-secondary" data-jump-cat="spices">View Masale</button>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="images/cow-ghee.jpg" alt="" />
+                  <span class="float-3d-tag">A2 Bilona</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="images/kashmiri-mirch.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="mega-slide mega-slide--wine">
+              <div class="mega-slide-copy">
+                <span class="mega-pill">⚡ Express 20-Min Drop</span>
+                <h2>Flat ₹50 Off on Orders ₹499+ with VARUN50</h2>
+                <p>Zero convenience fee, exact digital scale billing, and doorstep delivery across your mohalla.</p>
+                <div class="mega-actions">
+                  <button type="button" class="btn btn-cream btn-lg" id="bannerCopyVarun50">Apply VARUN50 Now →</button>
+                  <a href="#parchi" class="btn btn-glass">Send Quick Parchi</a>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="images/hero-combo.jpg" alt="" />
+                  <span class="float-3d-tag">Save ₹145</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="images/toor-dal.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 4 -->
+            <article class="mega-slide mega-slide--royal-spice">
+              <div class="mega-slide-copy">
+                <span class="mega-pill">🌶️ Royal Masala Collection</span>
+                <h2>Hand-Selected Haldi, Mirch &amp; Roasted Jeera</h2>
+                <p>Pure farm-sourced spices ground in small batches for authentic Indian aroma and rich color.</p>
+                <div class="mega-actions">
+                  <button type="button" class="btn btn-cream btn-lg" data-jump-cat="spices">Shop Spices →</button>
+                  <button type="button" class="btn btn-glass" data-jump-cat="dals">Browse Dals</button>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="images/haldi-powder.jpg" alt="" />
+                  <span class="float-3d-tag">Salem Haldi</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="images/jeera-masala.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="slider-arrow slider-arrow--prev" id="megaPrevBtn" aria-label="Previous banner slide">‹</button>
+          <button type="button" class="slider-arrow slider-arrow--next" id="megaNextBtn" aria-label="Next banner slide">›</button>
+
+          <div class="mega-dots" id="megaDots" role="tablist" aria-label="Banner slides">
+            <button type="button" class="mega-dot is-active" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="mega-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="mega-dot" data-slide="2" aria-label="Slide 3"></button>
+            <button type="button" class="mega-dot" data-slide="3" aria-label="Slide 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fresh Mandi Highlights Strip -->
+    <section class="highlights-strip" aria-label="Store Highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-chip">
+          <span class="highlight-icon" aria-hidden="true">🌾</span>
+          <div>
+            <strong>Chakki Fresh Weekly</strong>
+            <span>MP Sharbati &amp; Lokwan milled fresh</span>
+          </div>
+        </div>
+        <div class="highlight-chip">
+          <span class="highlight-icon" aria-hidden="true">🥛</span>
+          <div>
+            <strong>6:45 AM Dairy Stock</strong>
+            <span>Morning milk, curd &amp; fresh paneer</span>
+          </div>
+        </div>
+        <div class="highlight-chip">
+          <span class="highlight-icon" aria-hidden="true">⚖️</span>
+          <div>
+            <strong>Zero Short Weight</strong>
+            <span>Calibrated digital scale packing</span>
+          </div>
+        </div>
+        <div class="highlight-chip">
+          <span class="highlight-icon" aria-hidden="true">🎉</span>
+          <div>
+            <strong>Extra 10% Code: FRESH10</strong>
+            <span>Instant savings on any basket</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Quick Strip -->
+    <section class="categories-section" aria-label="Grocery Categories">
+      <div class="container">
+        <div class="section-head section-head--compact">
+          <div>
+            <span class="section-kicker">Browse Aisles</span>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <span class="section-hint">Tap any aisle to filter items</span>
+        </div>
+
+        <div class="category-strip" id="categoryStrip" role="tablist" aria-label="Product Categories">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers 3D Horizontal Slider -->
+    <section class="bestsellers-section" aria-label="Best Selling Groceries">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Mohalla Top Picks</span>
+            <h2 class="section-title">Trending This Morning</h2>
+          </div>
+          <div class="slider-nav-group">
+            <button type="button" class="circle-nav-btn" id="bestPrevBtn" aria-label="Scroll best sellers left">‹</button>
+            <button type="button" class="circle-nav-btn" id="bestNextBtn" aria-label="Scroll best sellers right">›</button>
+          </div>
+        </div>
+        <div class="bestseller-track" id="bestSellerTrack">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Big Morning Dairy & Breakfast Banner -->
+    <section class="full-banner-section" aria-label="Morning Fresh Dairy Offer">
+      <div class="container">
+        <div class="wide-split-banner wide-split-banner--cream">
+          <div class="wide-banner-copy">
+            <span class="wide-banner-tag">☀️ 6:45 AM Morning Dispatch</span>
+            <h2>Fresh Milk, Malai Paneer &amp; Indori Poha — Delivered Before Breakfast</h2>
+            <p>Start your morning hassle-free with daily chilled dairy and hot masala chai essentials delivered in 20 minutes.</p>
+            <div class="mega-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="bannerAddMilkBtn">+ Add 1L Milk (₹66)</button>
+              <button type="button" class="btn btn-secondary" data-jump-cat="dairy">Browse Dairy Aisle</button>
+            </div>
+          </div>
+          <div class="wide-banner-visual" aria-hidden="true">
+            <img src="images/thick-poha.jpg" alt="" class="wide-photo wide-photo--left" />
+            <img src="images/groundnut-oil.jpg" alt="" class="wide-photo wide-photo--right" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Grocery Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div>
+            <span class="section-kicker">Fresh Stock • Honest Rates</span>
+            <h2 class="section-title" id="catalogHeading">All Daily Essentials</h2>
+            <p class="catalog-count" id="catalogCount">Showing 16 essentials</p>
+          </div>
+
+          <div class="catalog-controls">
+            <label for="sortSelect" class="sr-only">Sort products</label>
+            <select id="sortSelect" class="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount">Biggest Savings</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-icon" aria-hidden="true">🧺</div>
+          <h3>No matching items found</h3>
+          <p>Try searching for "Atta", "Dal", "Ghee", "Chai", or reset your filter.</p>
+          <button type="button" id="resetFiltersBtn" class="btn btn-primary">Show All Groceries</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Monthly Ration Packs -->
+    <section class="ration-section" id="ration-packs">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">One-Click Monthly Savings</span>
+            <h2 class="section-title">Curated Monthly Ration Packs</h2>
+            <p class="section-subtitle">Pre-packed with fresh harvest grains, cold-pressed oils &amp; everyday masalas — extra bundle savings built in.</p>
+          </div>
+        </div>
+
+        <div class="ration-grid" id="rationGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Big Mid-Page Promo Banner -->
+    <section class="big-promo-section" aria-label="Monthly Savings Banner">
+      <div class="container">
+        <div class="big-promo-banner tilt-3d-subtle">
+          <div class="big-promo-content">
+            <span class="big-promo-kicker">🔥 Weekend Maha Bachat Offer</span>
+            <h2>Stock Your Whole Kitchen &amp; Unlock Free Express Delivery</h2>
+            <p>Combine any Monthly Ration Pack with spices or oils and save up to ₹750 compared to standard MRP.</p>
+            <div class="big-promo-actions">
+              <a href="#catalog" class="btn btn-amber btn-lg">Shop All Staples</a>
+              <button type="button" class="btn btn-glass" id="midBannerAddPackBtn">+ Add Popular Family Pack (₹1,999)</button>
+            </div>
+          </div>
+          <div class="big-promo-collage" aria-hidden="true">
+            <img src="images/haldi-powder.jpg" alt="" class="collage-card collage-card--1" />
+            <img src="images/mustard-oil.jpg" alt="" class="collage-card collage-card--2" />
+            <img src="images/kabuli-chana.jpg" alt="" class="collage-card collage-card--3" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Kirana Parchi (Slip) Builder -->
+    <section class="parchi-section" id="parchi">
+      <div class="container parchi-grid">
+        <div class="parchi-info">
+          <span class="section-kicker">Desi Kirana Convenience</span>
+          <h2 class="section-title">Send Your Quick Kirana Parchi</h2>
+          <p class="section-subtitle">
+            Miss typing out a long cart? Just jot down items like you write on a paper slip — or tap quick staples below — and send your list directly to Varun Ji via WhatsApp or request a call-back!
+          </p>
+
+          <div class="quick-chips-wrap">
+            <span class="chips-label">Tap to add to your parchi:</span>
+            <div class="quick-chips" id="parchiChips">
+              <button type="button" class="chip-btn" data-parchi-item="5kg Chakki Atta">+ 5kg Chakki Atta</button>
+              <button type="button" class="chip-btn" data-parchi-item="2L Full Cream Milk">+ 2L Milk</button>
+              <button type="button" class="chip-btn" data-parchi-item="1kg Toor Dal">+ 1kg Toor Dal</button>
+              <button type="button" class="chip-btn" data-parchi-item="1L Mustard Oil">+ 1L Mustard Oil</button>
+              <button type="button" class="chip-btn" data-parchi-item="500g Sugar &amp; 250g Chai">+ Sugar &amp; Chai</button>
+              <button type="button" class="chip-btn" data-parchi-item="1kg Poha &amp; 1kg Sooji">+ Poha &amp; Sooji</button>
+              <button type="button" class="chip-btn" data-parchi-item="Agarbatti &amp; Diya Oil">+ Pooja Samagri</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="parchi-pad">
+          <div class="parchi-pad-header">
+            <span class="parchi-pad-title">📝 Varun Kirana — Order Slip</span>
+            <span class="parchi-pad-date" id="parchiDate">Today</span>
+          </div>
+          <form id="parchiForm" class="parchi-form">
+            <label for="parchiItems" class="sr-only">Write your grocery list</label>
+            <textarea
+              id="parchiItems"
+              rows="5"
+              placeholder="Example:&#10;1. 5kg Sharbati Atta&#10;2. 1kg Toor Dal (unpolished)&#10;3. 2 packets Amul Butter&#10;4. 100g Jeera &amp; Haldi"
+              required
+            ></textarea>
+
+            <div class="parchi-inputs-row">
+              <input type="text" id="parchiName" placeholder="Your Name" required aria-label="Your Name" />
+              <input type="tel" id="parchiPhone" placeholder="Mobile / WhatsApp No." required aria-label="Mobile number" />
+            </div>
+
+            <div class="parchi-actions">
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Parchi for Fast Packing →
+              </button>
+            </div>
+            <p class="parchi-note">We confirm bill &amp; weight on WhatsApp before dispatch. Pay via UPI or Cash on Delivery.</p>
+          </form>
+          <div class="parchi-sent-box" id="parchiSentBox" hidden>
+            <div class="parchi-sent-badge">✓ Slip Logged at Counter</div>
+            <pre class="parchi-slip-preview" id="parchiSlipPreview"></pre>
+            <div class="parchi-sent-actions">
+              <button type="button" id="copyParchiBtn" class="btn btn-sm btn-secondary">Copy Slip</button>
+              <button type="button" id="newParchiBtn" class="btn btn-sm btn-primary">Write Another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Varun Kirana Store -->
+    <section class="why-section" id="why-us">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="section-kicker">The Varun Promise</span>
+          <h2 class="section-title">Why Families Trust Our Store</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🌾</div>
+            <h3>Handpicked &amp; Unpolished</h3>
+            <p>Direct sourcing from trusted mandis — zero artificial shine on dals and freshly milled atta batches every week.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">⚖️</div>
+            <h3>Exact Digital Weight</h3>
+            <p>Every loose staple is weighed on calibrated digital scales in front of our packing counter with transparent billing.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">⚡</div>
+            <h3>20-Min Mohalla Drop</h3>
+            <p>Dedicated local delivery riders mean your morning milk, spices, or forgotten recipe ingredients reach you warm and fast.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">💳</div>
+            <h3>UPI, Cash &amp; Khata</h3>
+            <p>Pay comfortably via GPay/PhonePe, cash on delivery, or opt into our trusted monthly neighborhood khata.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Ratings & Reviews Hub -->
+    <section class="ratings-hub-section" id="ratings">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Mohalla Ratings &amp; Reviews</span>
+            <h2 class="section-title">Trusted by 1,280+ Local Families</h2>
+          </div>
+          <div class="slider-nav-group">
+            <button type="button" class="circle-nav-btn" id="revPrevBtn" aria-label="Scroll reviews left">‹</button>
+            <button type="button" class="circle-nav-btn" id="revNextBtn" aria-label="Scroll reviews right">›</button>
+          </div>
+        </div>
+
+        <div class="ratings-overview-grid">
+          <!-- Overall Score & Star Breakdown -->
+          <div class="rating-summary-card">
+            <div class="rating-score-head">
+              <div>
+                <div class="rating-big-num" id="avgRatingValue">4.9</div>
+                <div class="rating-big-stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+                <p class="rating-total-count" id="totalRatingsCount">Based on 1,284 verified orders</p>
+              </div>
+              <span class="rating-badge-top">🏆 Top Rated Kirana</span>
+            </div>
+
+            <div class="rating-bars" id="ratingBars">
+              <div class="rating-bar-row"><span>5 ★</span><div class="r-track"><div class="r-fill" style="width: 89%"></div></div><strong>89%</strong></div>
+              <div class="rating-bar-row"><span>4 ★</span><div class="r-track"><div class="r-fill" style="width: 8%"></div></div><strong>8%</strong></div>
+              <div class="rating-bar-row"><span>3 ★</span><div class="r-track"><div class="r-fill" style="width: 2%"></div></div><strong>2%</strong></div>
+              <div class="rating-bar-row"><span>2 ★</span><div class="r-track"><div class="r-fill" style="width: 1%"></div></div><strong>1%</strong></div>
+              <div class="rating-bar-row"><span>1 ★</span><div class="r-track"><div class="r-fill" style="width: 0%"></div></div><strong>0%</strong></div>
+            </div>
+          </div>
+
+          <!-- Interactive Rate Us Card -->
+          <form class="rate-us-card" id="reviewForm">
+            <h3>Rate Your Experience</h3>
+            <p>Ordered from Varun Kirana Store recently? Share your feedback with neighbors.</p>
+            <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Choose star rating">
+              <button type="button" class="star-pick-btn is-lit" data-star="1" aria-label="1 star">★</button>
+              <button type="button" class="star-pick-btn is-lit" data-star="2" aria-label="2 stars">★</button>
+              <button type="button" class="star-pick-btn is-lit" data-star="3" aria-label="3 stars">★</button>
+              <button type="button" class="star-pick-btn is-lit" data-star="4" aria-label="4 stars">★</button>
+              <button type="button" class="star-pick-btn is-lit" data-star="5" aria-label="5 stars">★</button>
+              <span class="star-pick-label" id="starPickLabel">5 / 5 Excellent</span>
+            </div>
+            <div class="parchi-inputs-row">
+              <input type="text" id="revName" required placeholder="Your Name (e.g. Priya)" aria-label="Reviewer name" />
+              <input type="text" id="revArea" required placeholder="Colony / Sector" aria-label="Reviewer locality" />
+            </div>
+            <input type="text" id="revComment" required placeholder="What did you love? (e.g. Fresh atta, fast 15 min delivery)" aria-label="Review comment" />
+            <button type="submit" class="btn btn-primary btn-sm">Post Verified Review</button>
+          </form>
+        </div>
+
+        <!-- Horizontal Customer Reviews Slider -->
+        <div class="reviews-slider-track" id="reviewsTrack">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Big Bulk & Event Orders Banner -->
+    <section class="full-banner-section full-banner-section--tight" aria-label="Wholesale and Event Orders">
+      <div class="container">
+        <div class="wide-split-banner wide-split-banner--burgundy">
+          <div class="wide-banner-copy">
+            <span class="wide-banner-tag wide-banner-tag--cream">🎊 Family Functions &amp; Hostel Supply</span>
+            <h2>Need Bulk Kirana for Pooja, Weddings or Monthly Hostel Ration?</h2>
+            <p>Get wholesale mandi rates on 25 kg atta bags, 15 L oil tins, basmati sacks &amp; dry fruits with scheduled doorstep unloading.</p>
+            <div class="mega-actions">
+              <a href="#parchi" class="btn btn-cream btn-lg">Send Bulk Parchi List →</a>
+              <a href="tel:+919876543210" class="btn btn-glass">Call Varun Ji</a>
+            </div>
+          </div>
+          <div class="wide-banner-stats" aria-hidden="true">
+            <div class="b-stat"><strong>100%</strong><span>Wholesale Rates</span></div>
+            <div class="b-stat"><strong>Same Day</strong><span>Van Delivery</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Info & Contact -->
+    <section class="store-info-section" id="visit-store">
+      <div class="container store-card">
+        <div class="store-details">
+          <span class="section-kicker">Visit or Call Us</span>
+          <h2 class="section-title">Varun Kirana &amp; Provision Store</h2>
+          <p class="store-tagline">Serving fresh groceries &amp; warm neighborhood hospitality since 1998.</p>
+
+          <ul class="store-meta-list">
+            <li>
+              <span class="meta-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Store Address</strong>
+                <span>Shop No. 14, Main Market Road, Shastri Nagar</span>
+              </div>
+            </li>
+            <li>
+              <span class="meta-icon" aria-hidden="true">🕒</span>
+              <div>
+                <strong>Opening Hours</strong>
+                <span>Monday – Sunday: 7:00 AM to 10:30 PM</span>
+              </div>
+            </li>
+            <li>
+              <span class="meta-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Phone &amp; WhatsApp Orders</strong>
+                <span>+91 98765 43210 • varunkiranastore@example.com</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="store-highlight-box">
+          <h3>Need Urgent Morning Essentials?</h3>
+          <p>Milk, curd, bread, eggs, and fresh paneer restocked daily at 6:45 AM sharp.</p>
+          <div class="store-cta-row">
+            <a href="#catalog" class="btn btn-primary">Order Online Now</a>
+            <a href="tel:+919876543210" class="btn btn-outline">Call Store</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Varun Kirana Store</strong>
+        <p>Fresh grains, spices &amp; daily essentials for every household. Built with care for fast desktop &amp; mobile shopping.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#catalog">Groceries</a>
+        <a href="#ration-packs">Ration Packs</a>
+        <a href="#parchi">Quick Parchi</a>
+        <a href="#visit-store">Contact</a>
+      </div>
+      <div class="footer-copy">
+        <span>© <span id="currentYear">2026</span> Varun Kirana Store. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Quick-Nav Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile Quick Navigation">
+    <a href="#home" class="bottom-nav-item is-active" data-nav="home">
+      <span aria-hidden="true">🏠</span>
+      <span>Home</span>
+    </a>
+    <a href="#catalog" class="bottom-nav-item" data-nav="catalog">
+      <span aria-hidden="true">🌾</span>
+      <span>Aisles</span>
+    </a>
+    <button type="button" class="bottom-nav-item" id="mobileFocusSearchBtn">
+      <span aria-hidden="true">🔍</span>
+      <span>Search</span>
+    </button>
+    <a href="#parchi" class="bottom-nav-item" data-nav="parchi">
+      <span aria-hidden="true">📝</span>
+      <span>Parchi</span>
+    </a>
+    <button type="button" class="bottom-nav-item bottom-nav-cart" id="mobileBottomCartBtn" aria-label="Open Basket">
+      <span aria-hidden="true">🛒</span>
+      <span>Basket</span>
+      <span class="bottom-cart-pill" id="mobileBottomCartCount">0</span>
+    </button>
+  </nav>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside
+    class="cart-drawer"
+    id="cartDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cartTitle"
+    hidden
+  >
+    <div class="cart-drawer-header">
+      <div>
+        <h2 id="cartTitle">Your Kirana Basket</h2>
+        <p class="cart-subtitle" id="cartItemSummary">0 items selected</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Close basket">✕</button>
+    </div>
+
+    <!-- Free Delivery Progress -->
+    <div class="delivery-progress-box" id="deliveryProgressBox">
+      <p class="delivery-progress-text" id="deliveryProgressText">Add items worth ₹299 for FREE delivery</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="deliveryProgressFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-container" id="cartItemsContainer">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="cart-drawer-footer" id="cartFooter" hidden>
+      <!-- Coupon Input -->
+      <form id="couponForm" class="coupon-row">
+        <input
+          type="text"
+          id="couponInput"
+          placeholder="Coupon code (try VARUN50)"
+          aria-label="Coupon code"
+        />
+        <button type="submit" class="btn btn-sm btn-outline">Apply</button>
+      </form>
+      <p class="coupon-feedback" id="couponFeedback" aria-live="polite"></p>
+
+      <!-- Bill Summary -->
+      <div class="bill-summary">
+        <div class="bill-row">
+          <span>Item Total</span>
+          <span id="billSubtotal">₹0</span>
+        </div>
+        <div class="bill-row bill-savings" id="billSavingsRow">
+          <span>MRP Savings</span>
+          <span id="billSavings">-₹0</span>
+        </div>
+        <div class="bill-row" id="billCouponRow" hidden>
+          <span>Coupon Discount</span>
+          <span id="billCouponDiscount">-₹0</span>
+        </div>
+        <div class="bill-row">
+          <span>Delivery Fee</span>
+          <span id="billDelivery">₹20</span>
+        </div>
+        <div class="bill-row bill-total">
+          <span>To Pay</span>
+          <span id="billTotal">₹0</span>
+        </div>
+      </div>
+
+      <button type="button" id="proceedCheckoutBtn" class="btn btn-primary btn-full btn-lg">
+        Proceed to Checkout →
+      </button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutBackdrop" hidden>
+    <div class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="modal-header">
+        <h2 id="checkoutTitle">Complete Your Kirana Order</h2>
+        <button type="button" class="icon-close-btn" id="closeCheckoutBtn" aria-label="Close checkout">✕</button>
+      </div>
+
+      <form id="checkoutForm" class="checkout-form">
+        <div class="form-group">
+          <label for="custName">Full Name</label>
+          <input type="text" id="custName" required placeholder="e.g. Ananya Gupta" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="custPhone">Mobile Number</label>
+            <input type="tel" id="custPhone" required placeholder="10-digit mobile no." />
+          </div>
+          <div class="form-group">
+            <label for="deliverySlot">Delivery Slot</label>
+            <select id="deliverySlot">
+              <option value="Express (20 Mins)">⚡ Express (20 Mins)</option>
+              <option value="Morning (7 AM - 9 AM)">☀️ Morning (7 AM - 9 AM)</option>
+              <option value="Evening (6 PM - 8 PM)">🌆 Evening (6 PM - 8 PM)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="custAddress">House No., Street &amp; Landmark</label>
+          <textarea id="custAddress" rows="2" required placeholder="e.g. H.No 42, Lane 3, Near Hanuman Mandir"></textarea>
+        </div>
+
+        <div class="form-group">
+          <span class="field-label">Payment Mode</span>
+          <div class="payment-options">
+            <label class="payment-pill">
+              <input type="radio" name="paymentMode" value="UPI on Delivery (GPay/PhonePe)" checked />
+              <span>📱 UPI on Delivery</span>
+            </label>
+            <label class="payment-pill">
+              <input type="radio" name="paymentMode" value="Cash on Delivery" />
+              <span>💵 Cash on Delivery</span>
+            </label>
+            <label class="payment-pill">
+              <input type="radio" name="paymentMode" value="Monthly Mohalla Khata" />
+              <span>📒 Monthly Khata</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="checkout-total-bar">
+          <span>Final Payable:</span>
+          <strong id="checkoutPayable">₹0</strong>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full btn-lg">
+          Confirm Order
+        </button>
+      </form>
+
+      <!-- Order Success Receipt State -->
+      <div class="order-success" id="orderSuccessView" hidden>
+        <div class="success-check" aria-hidden="true">✓</div>
+        <h3>Order Confirmed!</h3>
+        <p id="orderReceiptMsg">Varun Ji has received your order and packing has started.</p>
+        <div class="receipt-card" id="receiptDetails"></div>
+        <button type="button" id="doneSuccessBtn" class="btn btn-primary btn-full">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="quickViewBackdrop" hidden>
+    <div class="quick-view-modal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+      <button type="button" class="icon-close-btn qv-close-btn" id="closeQuickViewBtn" aria-label="Close product details">✕</button>
+      <div class="qv-grid" id="quickViewContent">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
