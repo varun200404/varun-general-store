@@ -62,6 +62,8 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -73,7 +75,27 @@ body {
     radial-gradient(circle at 92% 24%, rgba(188, 154, 163, 0.16), transparent 38%);
   color: var(--ink-primary);
   line-height: 1.55;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+main,
+section,
+header,
+footer {
+  max-width: 100%;
+}
+
+.hero-grid > *,
+.mega-slide > *,
+.wide-split-banner > *,
+.big-promo-banner > *,
+.parchi-grid > *,
+.store-card > *,
+.ratings-overview-grid > *,
+.hero-showcase {
+  min-width: 0;
+  max-width: 100%;
 }
 
 img,
@@ -387,14 +409,20 @@ a {
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
+  gap: 10px;
+  min-width: 0;
+  flex-shrink: 1;
 }
 
 .brand-mark {
   width: 44px;
   height: 44px;
   flex-shrink: 0;
+}
+
+.brand-text {
+  min-width: 0;
+  overflow: hidden;
 }
 
 .brand-name {
@@ -1882,16 +1910,16 @@ a {
 }
 
 .bestseller-slide {
-  flex: 0 0 210px;
+  flex: 0 0 275px;
   scroll-snap-align: start;
   background: var(--bg-surface);
   border: 1.5px solid var(--border-subtle);
-  border-radius: 14px;
-  padding: 10px;
+  border-radius: 18px;
+  padding: 14px;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   transform-style: preserve-3d;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -2251,8 +2279,8 @@ a {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 15px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
   perspective: 1200px;
 }
 
@@ -2261,8 +2289,8 @@ a {
   flex-direction: column;
   background: linear-gradient(180deg, #EFE2C8 0%, #E3D1AE 100%);
   border: 1.5px solid rgba(59, 10, 18, 0.2);
-  border-radius: 14px;
-  padding: 11px;
+  border-radius: 18px;
+  padding: 16px;
   box-shadow: var(--shadow-xs);
   transform-style: preserve-3d;
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
@@ -2276,13 +2304,13 @@ a {
 
 .product-media {
   position: relative;
-  border-radius: 11px;
+  border-radius: 14px;
   background: #FAF1E1;
   aspect-ratio: 4 / 3;
   display: grid;
   place-items: center;
-  padding: 8px;
-  margin-bottom: 9px;
+  padding: 12px;
+  margin-bottom: 12px;
   overflow: hidden;
   cursor: pointer;
   perspective: 750px;
@@ -2394,10 +2422,10 @@ a {
 }
 
 .product-name {
-  font-size: 0.9rem;
+  font-size: 1.06rem;
   font-weight: 700;
-  margin: 4px 0 8px;
-  line-height: 1.28;
+  margin: 5px 0 10px;
+  line-height: 1.3;
   color: var(--ink-primary);
   cursor: pointer;
 }
@@ -2414,12 +2442,12 @@ a {
 }
 
 .product-rating {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 800;
   color: #3B0A12;
   background: #EFE2C8;
   border: 1px solid rgba(59, 10, 18, 0.16);
-  padding: 2px 6px;
+  padding: 3px 7px;
   border-radius: var(--radius-pill);
 }
 
@@ -2430,16 +2458,16 @@ a {
 .variant-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
-  margin-bottom: 10px;
+  gap: 6px;
+  margin-bottom: 12px;
 }
 
 .variant-btn {
-  padding: 3px 8px;
-  border-radius: 7px;
+  padding: 5px 11px;
+  border-radius: 8px;
   border: 1px solid var(--border-subtle);
   background: var(--bg-page);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--ink-secondary);
   transition: all 0.15s ease;
@@ -2457,8 +2485,8 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
-  padding-top: 8px;
+  gap: 8px;
+  padding-top: 10px;
   border-top: 1px dashed var(--border-subtle);
 }
 
@@ -2469,25 +2497,25 @@ a {
 }
 
 .product-price {
-  font-size: 1rem;
+  font-size: 1.24rem;
   font-weight: 800;
   color: var(--ink-primary);
 }
 
 .product-mrp {
-  font-size: 0.75rem;
+  font-size: 0.84rem;
   color: var(--ink-muted);
   text-decoration: line-through;
 }
 
 .add-btn {
-  padding: 6px 13px;
+  padding: 9px 18px;
   border-radius: var(--radius-pill);
   border: 1.5px solid var(--brand-green);
   background: var(--bg-surface);
   color: var(--brand-green);
   font-weight: 800;
-  font-size: 0.78rem;
+  font-size: 0.88rem;
   transition: all var(--transition);
 }
 
@@ -3406,6 +3434,8 @@ a {
   background: #3B0A12;
   color: #DCC8A3;
   padding: 38px 0;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 .footer-inner {
@@ -3569,8 +3599,8 @@ a {
 }
 
 .cart-item-thumb {
-  width: 58px;
-  height: 58px;
+  width: 68px;
+  height: 68px;
   border-radius: 12px;
   overflow: hidden;
   display: grid;
@@ -3827,12 +3857,14 @@ a {
   left: 0;
   right: 0;
   bottom: 0;
+  width: 100%;
+  max-width: 100%;
   z-index: 120;
   background: rgba(239, 226, 200, 0.96);
   backdrop-filter: blur(12px);
   border-top: 1px solid var(--border-subtle);
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .bottom-nav-item {
@@ -3862,7 +3894,7 @@ a {
 .bottom-cart-pill {
   position: absolute;
   top: 2px;
-  right: 14%;
+  right: calc(50% - 20px);
   min-width: 18px;
   height: 18px;
   padding: 0 5px;
@@ -3959,13 +3991,13 @@ a {
 
 @media (max-width: 1200px) {
   .product-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 1080px) {
   .product-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .pillars-grid {
@@ -4005,11 +4037,12 @@ a {
   }
 
   .mega-slide {
-    padding: 50px 26px 60px;
+    padding: 50px 24px 62px;
   }
 
   .mega-slide-visual {
-    height: 195px;
+    height: 205px;
+    margin-top: 6px;
   }
 
   .ration-grid,
@@ -4095,48 +4128,48 @@ a {
   }
 
   .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .product-card {
-    padding: 10px;
+    padding: 15px;
   }
 
   .product-tag-badge {
-    top: auto;
-    bottom: 6px;
-    left: 6px;
-    right: auto;
-    font-size: 0.64rem;
-    padding: 3px 7px;
+    top: 8px;
+    bottom: auto;
+    left: auto;
+    right: 8px;
+    font-size: 0.72rem;
+    padding: 4px 9px;
   }
 
   .product-discount-badge {
-    top: 6px;
-    left: 6px;
-    font-size: 0.66rem;
-    padding: 3px 7px;
+    top: 8px;
+    left: 8px;
+    font-size: 0.72rem;
+    padding: 4px 9px;
   }
 
   .product-name {
-    font-size: 0.88rem;
+    font-size: 1.05rem;
   }
 
   .product-price-box {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1px;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 8px;
     line-height: 1.15;
   }
 
   .product-price {
-    font-size: 1.02rem;
+    font-size: 1.24rem;
   }
 
   .add-btn {
-    padding: 7px 12px;
-    font-size: 0.8rem;
+    padding: 9px 18px;
+    font-size: 0.88rem;
   }
 
   .qty-stepper button {
@@ -4160,21 +4193,29 @@ a {
   }
 
   .floating-mini-cart {
-    left: 12px;
-    right: 12px;
-    bottom: 74px;
+    left: 10px;
+    right: 10px;
+    max-width: calc(100% - 20px);
+    bottom: 72px;
     justify-content: space-between;
     padding: 8px 10px 8px 14px;
   }
 
   .slider-arrow {
-    width: 32px;
-    height: 32px;
-    font-size: 1.2rem;
+    top: auto;
+    bottom: 118px;
+    transform: none;
+    width: 30px;
+    height: 30px;
+    font-size: 1.15rem;
   }
 
-  .slider-arrow--prev { left: 6px; }
-  .slider-arrow--next { right: 6px; }
+  .slider-arrow:hover {
+    transform: scale(1.06);
+  }
+
+  .slider-arrow--prev { left: 8px; }
+  .slider-arrow--next { right: 8px; }
 
   .mega-slider-section {
     padding: 12px 0 10px;
@@ -4239,7 +4280,13 @@ a {
   }
 
   .bestseller-slide {
-    flex: 0 0 210px;
+    flex: 0 0 250px;
+    padding: 13px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .store-card {
@@ -4450,18 +4497,14 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .product-card {
-    padding: 8px;
+  .mega-actions .btn {
+    white-space: normal;
+    text-align: center;
   }
 
-  .variant-btn {
-    font-size: 0.68rem;
-    padding: 3px 6px;
-  }
-
-  .add-btn {
-    padding: 6px 10px;
-    font-size: 0.74rem;
+  .header-actions {
+    gap: 6px;
+    flex-shrink: 0;
   }
 }
 
