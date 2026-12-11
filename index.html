@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#800020" />
-  <title>Varun Kirana Store — Fresh Daily Ration, Spices &amp; Mohalla Delivery</title>
+  <meta name="theme-color" content="#67242C" />
+  <title>V-MART — Superstore for Fruits, Grocery, Toys, Clothes, Drinks, Foods &amp; Wafers</title>
   <meta
     name="description"
-    content="Varun Kirana Store brings handpicked grains, unpolished dals, pure spices, dairy, and daily household essentials with 20-minute neighborhood delivery."
+    content="V-MART brings fresh fruits, daily grocery staples, kids toys, stylish clothes, chilled drinks, ready foods, and crunchy wafers with 20-minute express delivery."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,45 +18,55 @@
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23800020'/%3E%3Cpath d='M16 28h32l-4 22H20L16 28z' fill='%23FFF5E1'/%3E%3Cpath d='M24 28v-5a8 8 0 0 1 16 0v5' stroke='%23FFF5E1' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='39' r='4.5' fill='%23800020'/%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23B92635'/%3E%3Cpath d='M16 18l16 30 16-30h-8.5L32 33.5 24.5 18H16z' fill='%23FDFBFA'/%3E%3C/svg%3E"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#catalog">Skip to groceries</a>
 
-  <!-- Top Offer Ribbon -->
-  <div class="top-ribbon" role="region" aria-label="Store Announcements">
+  <!-- Impressive Top Discounts & Flash Offers Header -->
+  <div class="top-ribbon" role="region" aria-label="Store Discounts and Offers">
     <div class="container top-ribbon__inner">
-      <span>⚡ <strong>20-Min Express Delivery</strong> in your Mohalla</span>
-      <span class="ribbon-sep ribbon-hide-sm" aria-hidden="true">•</span>
-      <span class="ribbon-hide-sm">🛍️ Free Delivery on orders above <strong>₹299</strong></span>
-      <span class="ribbon-sep" aria-hidden="true">•</span>
-      <button type="button" class="coupon-pill" data-copy-code="VARUN50" title="Click to copy coupon code">
-        Save ₹50: <strong>VARUN50</strong>
+      <span class="ribbon-flash-tag">🔥 V-MART MEGA SALE</span>
+      <span>Flat <strong>₹50 OFF</strong> on ₹499+:</span>
+      <button type="button" class="coupon-pill" data-copy-code="VARUN50" title="Click to copy VARUN50">
+        Code: <strong>VARUN50</strong>
       </button>
+      <span class="ribbon-sep ribbon-hide-sm" aria-hidden="true">•</span>
+      <span class="ribbon-hide-sm">Extra <strong>10% OFF</strong>:</span>
+      <button type="button" class="coupon-pill ribbon-hide-sm" data-copy-code="FRESH10" title="Click to copy FRESH10">
+        Code: <strong>FRESH10</strong>
+      </button>
+      <span class="ribbon-sep ribbon-hide-sm" aria-hidden="true">•</span>
+      <span class="ribbon-hide-sm">⚡ Free 20-Min Delivery Above <strong>₹299</strong></span>
     </div>
   </div>
 
   <!-- Sticky Site Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#home" class="brand" aria-label="Varun Kirana Store Home">
+      <a href="#home" class="brand" aria-label="V-MART Home">
         <div class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="4" y="4" width="56" height="56" rx="16" fill="#800020" />
-            <path d="M16 28h32l-4.2 21.5a3 3 0 0 1-2.95 2.5H23.15a3 3 0 0 1-2.95-2.5L16 28Z" fill="#FFF5E1" />
-            <path d="M13 28h38" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" />
-            <path d="M24 28v-4a8 8 0 0 1 16 0v4" stroke="#FFF5E1" stroke-width="3.5" stroke-linecap="round" />
-            <path d="M32 34c3.5 0 6 2.7 6 6s-2.5 6-6 6-6-2.7-6-6 2.5-6 6-6Z" fill="#800020" />
-            <path d="M32 31.5c1.8-2.2 4.5-3 6.5-2.5-.2 2.2-1.5 4.2-4 5" stroke="#800020" stroke-width="2" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="vksLogoGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#59111D" />
+                <stop offset="0.55" stop-color="#3B0A12" />
+                <stop offset="1" stop-color="#29060B" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#vksLogoGrad)" />
+            <path d="M16 17h9.5L32 34.5 38.5 17H48L35.5 47h-7L16 17Z" fill="#EFE2C8" />
+            <circle cx="48" cy="16" r="4" fill="#DCC8A3" />
           </svg>
         </div>
         <div class="brand-text">
           <div class="brand-title-row">
-            <span class="brand-name">Varun Kirana Store</span>
+            <span class="brand-name">V-MART</span>
+            <span class="brand-verified" title="Trusted Superstore">★ 4.9</span>
           </div>
-          <span class="brand-sub" lang="hi">वरुण किराना स्टोर • शुद्ध व ताज़ा राशन</span>
+          <span class="brand-sub">V-MART Superstore • Fruits, Grocery, Toys &amp; Fashion</span>
         </div>
       </a>
 
@@ -70,8 +80,8 @@
           type="search"
           id="searchInput"
           class="search-input"
-          placeholder="Search atta, toor dal, desi ghee, chai, masala..."
-          aria-label="Search grocery items"
+          placeholder="Search fruits, grocery, toys, clothes, drinks, wafers..."
+          aria-label="Search store items"
           autocomplete="off"
         />
         <button type="button" id="clearSearchBtn" class="search-clear" aria-label="Clear search" hidden>✕</button>
@@ -79,17 +89,16 @@
 
       <!-- Desktop Navigation -->
       <nav class="desktop-nav" aria-label="Primary Navigation">
-        <a href="#catalog">Groceries</a>
-        <a href="#ration-packs">Ration Packs</a>
-        <a href="#parchi">Quick Parchi</a>
-        <a href="#visit-store">Visit Store</a>
+        <a href="#catalog">Shop All</a>
+        <a href="#ration-packs">Combos</a>
+        <a href="#visit-store">Visit V-MART</a>
       </nav>
 
       <!-- Header Actions -->
       <div class="header-actions">
-        <div class="store-status-pill" title="Store is currently open">
+        <div class="store-status-pill" title="V-MART is currently open">
           <span class="status-dot" aria-hidden="true"></span>
-          <span>Open Now</span>
+          <span>Open • 10:30 PM</span>
         </div>
 
         <button type="button" id="openCartBtn" class="cart-trigger" aria-label="Open shopping basket">
@@ -97,7 +106,7 @@
             <path d="M6 8h12l-1 11a2 2 0 0 1-2 1.8H9A2 2 0 0 1 7 19.8L6 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
             <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
           </svg>
-          <span class="cart-trigger-label">Basket</span>
+          <span class="cart-trigger-label" id="headerCartTotal">₹0</span>
           <span class="cart-badge" id="headerCartCount">0</span>
         </button>
 
@@ -116,6 +125,22 @@
       </div>
     </div>
 
+    <!-- Header Quick Discounts & Departments Strip -->
+    <div class="header-deals-strip">
+      <div class="container header-deals-inner">
+        <button type="button" class="deal-quick-btn is-hot" id="quickFilterDealsBtn">🔥 Biggest Savings</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="fruits">🍎 Fruits</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="grains">🌾 Grocery &amp; Atta</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="toys">🧸 Toys</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="clothes">👕 Clothes</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="drinks">🥤 Drinks</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="foods">🍕 Foods</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="wafers">🥨 Wafers</button>
+        <button type="button" class="deal-quick-btn" data-jump-cat="dairy">🥛 Dairy</button>
+        <a href="#ration-packs" class="deal-quick-btn deal-quick-link">🎁 Save ₹750 Packs →</a>
+      </div>
+    </div>
+
     <!-- Mobile Search Row (Shown on <= 900px) -->
     <div class="mobile-search-bar">
       <div class="container">
@@ -128,8 +153,8 @@
             type="search"
             id="mobileSearchInput"
             class="search-input"
-            placeholder="Search atta, dal, oil, dairy, snacks..."
-            aria-label="Search grocery items on mobile"
+            placeholder="Search fruits, grocery, toys, clothes, wafers..."
+            aria-label="Search store items on mobile"
             autocomplete="off"
           />
           <button type="button" id="clearMobileSearchBtn" class="search-clear" aria-label="Clear mobile search" hidden>✕</button>
@@ -141,84 +166,340 @@
   <!-- Mobile Slide-Down Navigation Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" hidden>
     <nav class="mobile-nav-links" aria-label="Mobile Navigation">
-      <a href="#catalog" class="mobile-nav-link">🛒 Browse Groceries</a>
-      <a href="#ration-packs" class="mobile-nav-link">📦 Monthly Ration Packs</a>
-      <a href="#parchi" class="mobile-nav-link">📝 Quick Kirana Parchi</a>
-      <a href="#why-us" class="mobile-nav-link">✨ Why Varun Kirana</a>
+      <a href="#catalog" class="mobile-nav-link">🛒 Browse V-MART Store</a>
+      <a href="#ration-packs" class="mobile-nav-link">📦 Value Saver Combos</a>
+      <a href="#parchi" class="mobile-nav-link">📝 Quick Order Slip</a>
+      <a href="#why-us" class="mobile-nav-link">✨ Why V-MART</a>
+      <a href="#gallery" class="mobile-nav-link">🖼️ Store &amp; Product Images</a>
       <a href="#visit-store" class="mobile-nav-link">📍 Store Location &amp; Timings</a>
     </nav>
     <div class="mobile-drawer-footer">
       <span class="store-hours-note">Open Daily: 7:00 AM – 10:30 PM</span>
-      <a href="tel:+919876543210" class="btn btn-outline btn-sm">Call Store</a>
+      <a href="tel:+919876543210" class="btn btn-outline btn-sm">Call V-MART</a>
     </div>
   </div>
 
   <main id="home">
+    <!-- Front-Screen Big 3D Video Promotional Banner Slider -->
+    <section class="mega-slider-section" aria-label="V-MART Featured 3D Video Banners">
+      <div class="container">
+        <div class="mega-slider" id="megaBannerSlider">
+          <div class="mega-video-hud">
+            <span class="mega-live-badge"><i aria-hidden="true"></i> 3D VIDEO BANNER</span>
+            <span class="mega-scene-counter" id="megaSceneCounter">01 / 04</span>
+          </div>
+
+          <div class="mega-slides-track" id="megaSlidesTrack">
+            <!-- Slide 1: Superstore Aisles -->
+            <article class="mega-slide mega-slide--burgundy is-active">
+              <img class="mega-video-bg" src="store-aisles.jpg" alt="" aria-hidden="true" loading="eager" />
+              <div class="mega-video-vignette mega-video-vignette--burgundy" aria-hidden="true"></div>
+              <div class="mega-slide-copy">
+                <span class="mega-pill">🏪 Welcome to V-MART Superstore</span>
+                <h2>Everything Fresh Under One Roof — Grocery, Snacks &amp; More</h2>
+                <p>Explore stocked aisles of chakki atta, royal basmati, crispy wafers, cold drinks, and daily household essentials.</p>
+                <div class="mega-actions">
+                  <a href="#catalog" class="btn btn-cream btn-lg">Explore All 48+ Items →</a>
+                  <button type="button" class="btn btn-glass" data-jump-cat="grains">Shop Grocery</button>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="store-aisles.jpg" alt="" />
+                  <span class="float-3d-tag">V-MART Aisles</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="store-supermart.jpg" alt="" />
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--mini">
+                  <img src="cow-ghee.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2: Fresh Fruits & Produce Rack -->
+            <article class="mega-slide mega-slide--cream">
+              <img class="mega-video-bg" src="store-produce.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <div class="mega-video-vignette mega-video-vignette--cream" aria-hidden="true"></div>
+              <div class="mega-slide-copy">
+                <span class="mega-pill mega-pill--burgundy">🍎 Farm-Fresh Produce Zone</span>
+                <h2>Handpicked Fruits, Apples, Alphonso Mangoes &amp; Oranges</h2>
+                <p>Sorted every morning on wooden market racks for natural sweetness, freshness, and zero bruising.</p>
+                <div class="mega-actions">
+                  <button type="button" class="btn btn-primary btn-lg" data-jump-cat="fruits">Shop Fresh Fruits →</button>
+                  <button type="button" class="btn btn-secondary" data-jump-cat="dairy">View Dairy</button>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="store-produce.jpg" alt="" />
+                  <span class="float-3d-tag">Fresh Produce</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="red-apples.jpg" alt="" />
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--mini">
+                  <img src="alphonso-mangoes.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3: Store Exterior + Clothes & Toys -->
+            <article class="mega-slide mega-slide--wine">
+              <img class="mega-video-bg" src="store-exterior.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <div class="mega-video-vignette mega-video-vignette--wine" aria-hidden="true"></div>
+              <div class="mega-slide-copy">
+                <span class="mega-pill">👕 Fashion &amp; Kids Zone</span>
+                <h2>Trendy Everyday Clothes, Sneakers &amp; Fun Kids Toys</h2>
+                <p>Upgrade your wardrobe with pure cotton tees, denim, kurtas &amp; gift playful toys for kids at V-MART prices.</p>
+                <div class="mega-actions">
+                  <button type="button" class="btn btn-cream btn-lg" data-jump-cat="clothes">Shop Clothes →</button>
+                  <button type="button" class="btn btn-glass" data-jump-cat="toys">Shop Toys</button>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="store-exterior.jpg" alt="" />
+                  <span class="float-3d-tag">V-MART Storefront</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="plush-teddy.jpg" alt="" />
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--mini">
+                  <img src="street-sneakers.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 4: Drinks, Foods & Wafers -->
+            <article class="mega-slide mega-slide--royal-spice">
+              <img class="mega-video-bg" src="stone-pizza.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <div class="mega-video-vignette mega-video-vignette--crimson" aria-hidden="true"></div>
+              <div class="mega-slide-copy">
+                <span class="mega-pill">🥨 Party Drinks, Foods &amp; Wafers</span>
+                <h2>Chilled Juices, Pizza, Instant Noodles &amp; Crispy Wafers</h2>
+                <p>Craving an evening snack or party spread? Grab chilled drinks, nachos, popcorn, and wafers with VARUN50!</p>
+                <div class="mega-actions">
+                  <button type="button" class="btn btn-cream btn-lg" data-jump-cat="wafers">Shop Wafers &amp; Drinks →</button>
+                  <button type="button" class="btn btn-glass" data-jump-cat="foods">View Foods</button>
+                </div>
+              </div>
+              <div class="mega-slide-visual" aria-hidden="true">
+                <div class="banner-photo-3d banner-photo-3d--main">
+                  <img src="potato-wafers.jpg" class="is-contain-photo" alt="" />
+                  <span class="float-3d-tag">Crispy Wafers</span>
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--sub">
+                  <img src="orange-juice.jpg" alt="" />
+                </div>
+                <div class="banner-photo-3d banner-photo-3d--mini">
+                  <img src="cheese-nachos.jpg" alt="" />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="slider-arrow slider-arrow--prev" id="megaPrevBtn" aria-label="Previous banner slide">‹</button>
+          <button type="button" class="slider-arrow slider-arrow--next" id="megaNextBtn" aria-label="Next banner slide">›</button>
+
+          <div class="mega-video-bar">
+            <button type="button" class="mega-play-btn" id="megaPlayToggleBtn" aria-label="Pause 3D video banners">⏸</button>
+            <div class="mega-progress-track" aria-hidden="true">
+              <div class="mega-progress-fill" id="megaProgressFill"></div>
+            </div>
+            <div class="mega-dots" id="megaDots" role="tablist" aria-label="Banner slides">
+              <button type="button" class="mega-dot is-active" data-slide="0" aria-label="Slide 1"></button>
+              <button type="button" class="mega-dot" data-slide="1" aria-label="Slide 2"></button>
+              <button type="button" class="mega-dot" data-slide="2" aria-label="Slide 3"></button>
+              <button type="button" class="mega-dot" data-slide="3" aria-label="Slide 4"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Hero Section -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="hero-eyebrow">
-            <span class="eyebrow-badge">Est. 1998 • Trusted Mohalla Kirana</span>
-            <span class="eyebrow-live">20-Min Delivery</span>
+            <span class="eyebrow-badge">Est. 1998 • V-MART Superstore</span>
+            <span class="eyebrow-live">⚡ 20-Min Express Drop</span>
+            <span class="eyebrow-timer" id="flashTimer" title="Today's flash offer timer">🔥 Deal Ends 02:45:00</span>
           </div>
 
           <h1 class="hero-title">
-            Pure Grains, Fresh Spices &amp; Daily Ration —
-            <span class="highlight-text">Delivered Home.</span>
+            V-MART Mega Store — Fruits, Grocery, Fashion, Toys &amp;
+            <span class="highlight-text">Daily Snacks.</span>
           </h1>
 
           <p class="hero-desc">
-            From chakki-fresh MP Sharbati atta and unpolished dals to morning milk, snacks, and pooja needs — shop honest kirana prices with digital weight accuracy and zero hidden fees.
+            Your neighborhood all-in-one V-MART Superstore! Shop farm-fresh fruits, daily grocery staples, kids toys, stylish clothes, chilled drinks, ready foods, and crispy wafers with 20-minute doorstep delivery.
           </p>
 
           <div class="hero-cta-group">
             <a href="#catalog" class="btn btn-primary btn-lg">
-              Shop Daily Essentials
+              Shop V-MART Now
               <span aria-hidden="true">→</span>
             </a>
             <a href="#parchi" class="btn btn-secondary btn-lg">
-              Write Kirana Parchi
+              Quick Order Slip
             </a>
           </div>
 
           <div class="hero-trust-strip">
             <div class="trust-stat">
-              <strong>500+</strong>
-              <span>Daily Staples</span>
+              <strong>48+</strong>
+              <span>Curated Products</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-stat">
+              <strong>9 Sections</strong>
+              <span>All Under One Roof</span>
             </div>
             <div class="trust-divider" aria-hidden="true"></div>
             <div class="trust-stat">
               <strong>20 Min</strong>
-              <span>Local Drop</span>
-            </div>
-            <div class="trust-divider" aria-hidden="true"></div>
-            <div class="trust-stat">
-              <strong>UPI / COD</strong>
-              <span>&amp; Monthly Khata</span>
+              <span>Express Delivery</span>
             </div>
           </div>
         </div>
 
-        <!-- Hero Visual Spotlight Card -->
+        <!-- Hero Visual Spotlight Card featuring User's Store Photos -->
         <div class="hero-showcase">
+          <div class="hero-3d-floaters" aria-hidden="true">
+            <div class="hero-3d-floater hero-floater--1">
+              <img src="red-apples.jpg" alt="" />
+              <span>Fresh Fruits</span>
+            </div>
+            <div class="hero-3d-floater hero-floater--2">
+              <img src="plush-teddy.jpg" alt="" />
+              <span>Toys &amp; Gifts</span>
+            </div>
+            <div class="hero-3d-floater hero-floater--3">
+              <img src="potato-wafers.jpg" alt="" />
+              <span>20-Min Drop</span>
+            </div>
+          </div>
+
           <div class="showcase-card tilt-3d" id="heroTiltCard">
             <div class="showcase-glare" aria-hidden="true"></div>
             <div class="showcase-badge-row">
-              <span class="tag-fresh">🔥 Morning Fresh Deal</span>
+              <span class="tag-fresh">🏪 Inside V-MART Superstore</span>
               <span class="tag-save">Save ₹145</span>
             </div>
 
-            <div class="showcase-illustration">
-              <img
-                src="images/hero-combo.jpg"
-                alt="Essential Kitchen Starter Combo featuring Chakki Atta, Desi Cow Ghee, Toor Dal, and Spices"
-                loading="eager"
-              />
+            <div class="showcase-illustration cinema-stage" id="heroCinemaStage" role="region" aria-label="V-MART 3D Storefront Animation Reel">
+              <div class="cinema-hud">
+                <span class="cinema-live-badge"><i aria-hidden="true"></i> 3D STORE REEL</span>
+                <span class="cinema-timecode" id="cinemaTimecode">01 / 06</span>
+              </div>
+
+              <div class="cinema-scenes" id="cinemaScenes">
+                <!-- Scene 1: Superstore Welcome -->
+                <div class="cinema-scene cinema-scene--1 is-active" data-scene="0">
+                  <img class="cinema-bg" src="store-supermart.jpg" alt="V-MART Superstore interior shelves and drinks chiller" loading="eager" />
+                  <div class="cinema-vignette"></div>
+                  <div class="cinema-3d-pedestal" aria-hidden="true">
+                    <img class="cinema-prop cinema-prop--main" src="hero-combo.jpg" alt="" />
+                    <img class="cinema-prop cinema-prop--accent" src="store-exterior.jpg" alt="" />
+                  </div>
+                  <div class="cinema-caption">
+                    <span class="cinema-cap-kicker">Welcome to V-MART</span>
+                    <strong>48+ Daily Essentials Under One Roof</strong>
+                  </div>
+                </div>
+
+                <!-- Scene 2: Fresh Fruits & Produce -->
+                <div class="cinema-scene cinema-scene--2" data-scene="1">
+                  <img class="cinema-bg" src="store-produce.jpg" alt="Fresh fruits and produce display rack" loading="lazy" />
+                  <div class="cinema-vignette"></div>
+                  <div class="cinema-3d-pedestal" aria-hidden="true">
+                    <img class="cinema-prop cinema-prop--main" src="red-apples.jpg" alt="" />
+                    <img class="cinema-prop cinema-prop--accent" src="alphonso-mangoes.jpg" alt="" />
+                  </div>
+                  <div class="cinema-caption">
+                    <span class="cinema-cap-kicker">🍎 Farm-Fresh Fruits</span>
+                    <strong>Himachali Apples &amp; Ratnagiri Mangoes</strong>
+                  </div>
+                </div>
+
+                <!-- Scene 3: Daily Grocery & Cow Ghee -->
+                <div class="cinema-scene cinema-scene--3" data-scene="2">
+                  <img class="cinema-bg" src="store-aisles.jpg" alt="V-MART grocery aisles stocked with staples" loading="lazy" />
+                  <div class="cinema-vignette"></div>
+                  <div class="cinema-3d-pedestal" aria-hidden="true">
+                    <img class="cinema-prop cinema-prop--main" src="atta-sharbati.jpg" alt="" />
+                    <img class="cinema-prop cinema-prop--accent" src="cow-ghee.jpg" alt="" />
+                  </div>
+                  <div class="cinema-caption">
+                    <span class="cinema-cap-kicker">🌾 Grocery &amp; Atta</span>
+                    <strong>Sharbati Atta, Royal Basmati &amp; A2 Ghee</strong>
+                  </div>
+                </div>
+
+                <!-- Scene 4: Kids Toys Corner -->
+                <div class="cinema-scene cinema-scene--4" data-scene="3">
+                  <img class="cinema-bg" src="plush-teddy.jpg" alt="V-MART kids toys spotlight" loading="lazy" />
+                  <div class="cinema-vignette"></div>
+                  <div class="cinema-3d-pedestal" aria-hidden="true">
+                    <img class="cinema-prop cinema-prop--main" src="diecast-car.jpg" alt="" />
+                    <img class="cinema-prop cinema-prop--accent" src="building-blocks.jpg" alt="" />
+                  </div>
+                  <div class="cinema-caption">
+                    <span class="cinema-cap-kicker">🧸 Kids Toys Zone</span>
+                    <strong>Teddy Bears, Die-Cast Cars &amp; Blocks</strong>
+                  </div>
+                </div>
+
+                <!-- Scene 5: Fashion & Footwear -->
+                <div class="cinema-scene cinema-scene--5" data-scene="4">
+                  <img class="cinema-bg" src="cotton-tshirt.jpg" alt="V-MART fashion and clothes collection" loading="lazy" />
+                  <div class="cinema-vignette"></div>
+                  <div class="cinema-3d-pedestal" aria-hidden="true">
+                    <img class="cinema-prop cinema-prop--main" src="street-sneakers.jpg" alt="" />
+                    <img class="cinema-prop cinema-prop--accent" src="denim-jeans.jpg" alt="" />
+                  </div>
+                  <div class="cinema-caption">
+                    <span class="cinema-cap-kicker">👕 Clothes &amp; Shoes</span>
+                    <strong>Cotton Tees, Indigo Jeans &amp; Sneakers</strong>
+                  </div>
+                </div>
+
+                <!-- Scene 6: Party Drinks, Foods & Wafers -->
+                <div class="cinema-scene cinema-scene--6" data-scene="5">
+                  <img class="cinema-bg" src="stone-pizza.jpg" alt="Ready foods, chilled juices, and snacks" loading="lazy" />
+                  <div class="cinema-vignette"></div>
+                  <div class="cinema-3d-pedestal" aria-hidden="true">
+                    <img class="cinema-prop cinema-prop--main is-contain-photo" src="potato-wafers.jpg" alt="" />
+                    <img class="cinema-prop cinema-prop--accent" src="orange-juice.jpg" alt="" />
+                  </div>
+                  <div class="cinema-caption">
+                    <span class="cinema-cap-kicker">⚡ 20-Min Drop</span>
+                    <strong>Juices, Margherita Pizza &amp; Crispy Wafers</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cinema-controls">
+                <button type="button" class="cinema-ctrl-btn" id="cinemaToggleBtn" aria-label="Pause 3D reel">⏸</button>
+                <div class="cinema-progress-track" aria-hidden="true">
+                  <div class="cinema-progress-fill" id="cinemaProgressFill"></div>
+                </div>
+                <div class="cinema-dots" id="cinemaDots" aria-label="Reel scenes">
+                  <button type="button" class="cinema-dot is-active" data-cinema-scene="0" aria-label="Scene 1"></button>
+                  <button type="button" class="cinema-dot" data-cinema-scene="1" aria-label="Scene 2"></button>
+                  <button type="button" class="cinema-dot" data-cinema-scene="2" aria-label="Scene 3"></button>
+                  <button type="button" class="cinema-dot" data-cinema-scene="3" aria-label="Scene 4"></button>
+                  <button type="button" class="cinema-dot" data-cinema-scene="4" aria-label="Scene 5"></button>
+                  <button type="button" class="cinema-dot" data-cinema-scene="5" aria-label="Scene 6"></button>
+                </div>
+                <button type="button" class="cinema-ctrl-btn" id="cinemaNextBtn" aria-label="Next 3D scene">›</button>
+              </div>
             </div>
 
             <div class="showcase-body">
-              <h2 class="showcase-title">Essential Kitchen Starter Combo</h2>
+              <h2 class="showcase-title">V-MART Family Welcome Combo</h2>
               <p class="showcase-items">MP Sharbati Atta (5 kg) + Unpolished Toor Dal (1 kg) + Pure Cow Ghee (500 ml) + Haldi &amp; Mirch Pack</p>
               <div class="showcase-footer">
                 <div class="price-stack">
@@ -236,7 +517,7 @@
           <div class="pincode-card">
             <div class="pincode-icon" aria-hidden="true">🛵</div>
             <div class="pincode-content">
-              <label for="localityInput" class="pincode-label">Check 20-Min Delivery Availability</label>
+              <label for="localityInput" class="pincode-label">Check V-MART 20-Min Delivery Availability</label>
               <form id="deliveryCheckForm" class="pincode-form">
                 <input
                   type="text"
@@ -255,109 +536,77 @@
       </div>
     </section>
 
-    <!-- Big 3D Promotional Banner Slider -->
-    <section class="mega-slider-section" aria-label="Featured Store Offers">
+    <!-- 6 Big Visual Department Collection Banners -->
+    <section class="collections-banner-section" aria-label="Shop V-MART Departments">
       <div class="container">
-        <div class="mega-slider" id="megaBannerSlider">
-          <div class="mega-slides-track" id="megaSlidesTrack">
-            <!-- Slide 1 -->
-            <article class="mega-slide mega-slide--burgundy">
-              <div class="mega-slide-copy">
-                <span class="mega-pill">🌾 New Harvest Arrivals</span>
-                <h2>Grand Mohalla Ration Mela — Save Up to 22%</h2>
-                <p>Chakki-milled MP Sharbati Atta, aged Royal Basmati &amp; unpolished farm dals packed fresh daily.</p>
-                <div class="mega-actions">
-                  <a href="#ration-packs" class="btn btn-cream btn-lg">Explore Ration Packs →</a>
-                  <button type="button" class="btn btn-glass" data-jump-cat="grains">Shop Grains</button>
-                </div>
-              </div>
-              <div class="mega-slide-visual" aria-hidden="true">
-                <div class="banner-photo-3d banner-photo-3d--main">
-                  <img src="images/atta-sharbati.jpg" alt="" />
-                  <span class="float-3d-tag">MP Sharbati</span>
-                </div>
-                <div class="banner-photo-3d banner-photo-3d--sub">
-                  <img src="images/basmati-rice.jpg" alt="" />
-                </div>
-              </div>
-            </article>
-
-            <!-- Slide 2 -->
-            <article class="mega-slide mega-slide--cream">
-              <div class="mega-slide-copy">
-                <span class="mega-pill mega-pill--burgundy">🫙 Purity Guaranteed</span>
-                <h2>Bilona A2 Cow Ghee &amp; Cold-Pressed Oils</h2>
-                <p>Aromatic granular desi ghee, kachi ghani mustard oil, and vibrant Kashmiri mirch &amp; Salem haldi.</p>
-                <div class="mega-actions">
-                  <button type="button" class="btn btn-primary btn-lg" data-jump-cat="oils">Shop Oils &amp; Ghee →</button>
-                  <button type="button" class="btn btn-secondary" data-jump-cat="spices">View Masale</button>
-                </div>
-              </div>
-              <div class="mega-slide-visual" aria-hidden="true">
-                <div class="banner-photo-3d banner-photo-3d--main">
-                  <img src="images/cow-ghee.jpg" alt="" />
-                  <span class="float-3d-tag">A2 Bilona</span>
-                </div>
-                <div class="banner-photo-3d banner-photo-3d--sub">
-                  <img src="images/kashmiri-mirch.jpg" alt="" />
-                </div>
-              </div>
-            </article>
-
-            <!-- Slide 3 -->
-            <article class="mega-slide mega-slide--wine">
-              <div class="mega-slide-copy">
-                <span class="mega-pill">⚡ Express 20-Min Drop</span>
-                <h2>Flat ₹50 Off on Orders ₹499+ with VARUN50</h2>
-                <p>Zero convenience fee, exact digital scale billing, and doorstep delivery across your mohalla.</p>
-                <div class="mega-actions">
-                  <button type="button" class="btn btn-cream btn-lg" id="bannerCopyVarun50">Apply VARUN50 Now →</button>
-                  <a href="#parchi" class="btn btn-glass">Send Quick Parchi</a>
-                </div>
-              </div>
-              <div class="mega-slide-visual" aria-hidden="true">
-                <div class="banner-photo-3d banner-photo-3d--main">
-                  <img src="images/hero-combo.jpg" alt="" />
-                  <span class="float-3d-tag">Save ₹145</span>
-                </div>
-                <div class="banner-photo-3d banner-photo-3d--sub">
-                  <img src="images/toor-dal.jpg" alt="" />
-                </div>
-              </div>
-            </article>
-
-            <!-- Slide 4 -->
-            <article class="mega-slide mega-slide--royal-spice">
-              <div class="mega-slide-copy">
-                <span class="mega-pill">🌶️ Royal Masala Collection</span>
-                <h2>Hand-Selected Haldi, Mirch &amp; Roasted Jeera</h2>
-                <p>Pure farm-sourced spices ground in small batches for authentic Indian aroma and rich color.</p>
-                <div class="mega-actions">
-                  <button type="button" class="btn btn-cream btn-lg" data-jump-cat="spices">Shop Spices →</button>
-                  <button type="button" class="btn btn-glass" data-jump-cat="dals">Browse Dals</button>
-                </div>
-              </div>
-              <div class="mega-slide-visual" aria-hidden="true">
-                <div class="banner-photo-3d banner-photo-3d--main">
-                  <img src="images/haldi-powder.jpg" alt="" />
-                  <span class="float-3d-tag">Salem Haldi</span>
-                </div>
-                <div class="banner-photo-3d banner-photo-3d--sub">
-                  <img src="images/jeera-masala.jpg" alt="" />
-                </div>
-              </div>
-            </article>
+        <div class="section-head section-head--compact">
+          <div>
+            <span class="section-kicker">All V-MART Departments</span>
+            <h2 class="section-title">Explore Store Sections</h2>
           </div>
+          <span class="section-hint">Click any banner to open section</span>
+        </div>
 
-          <button type="button" class="slider-arrow slider-arrow--prev" id="megaPrevBtn" aria-label="Previous banner slide">‹</button>
-          <button type="button" class="slider-arrow slider-arrow--next" id="megaNextBtn" aria-label="Next banner slide">›</button>
+        <div class="collections-grid">
+          <button type="button" class="collection-banner" data-jump-cat="fruits">
+            <img src="store-produce.jpg" alt="V-MART Fresh Fruits Section" loading="lazy" />
+            <div class="collection-overlay collection-overlay--burgundy">
+              <span class="collection-kicker">Farm Fresh</span>
+              <h3>🍎 Fruits Section</h3>
+              <p>Apples, Alphonso Mangoes, Bananas &amp; Oranges</p>
+              <span class="collection-cta">Shop Fruits →</span>
+            </div>
+          </button>
 
-          <div class="mega-dots" id="megaDots" role="tablist" aria-label="Banner slides">
-            <button type="button" class="mega-dot is-active" data-slide="0" aria-label="Slide 1"></button>
-            <button type="button" class="mega-dot" data-slide="1" aria-label="Slide 2"></button>
-            <button type="button" class="mega-dot" data-slide="2" aria-label="Slide 3"></button>
-            <button type="button" class="mega-dot" data-slide="3" aria-label="Slide 4"></button>
-          </div>
+          <button type="button" class="collection-banner" data-jump-cat="grains">
+            <img src="store-aisles.jpg" alt="V-MART Grocery Staples Section" loading="lazy" />
+            <div class="collection-overlay collection-overlay--wine">
+              <span class="collection-kicker">Daily Pantry</span>
+              <h3>🌾 Grocery Section</h3>
+              <p>Atta, Basmati Rice, Dals, Ghee &amp; Masale</p>
+              <span class="collection-cta">Shop Grocery →</span>
+            </div>
+          </button>
+
+          <button type="button" class="collection-banner" data-jump-cat="toys">
+            <img src="plush-teddy.jpg" alt="V-MART Kids Toys Section" loading="lazy" />
+            <div class="collection-overlay collection-overlay--gold">
+              <span class="collection-kicker">Kids Corner</span>
+              <h3>🧸 Toys Section</h3>
+              <p>Teddy Bears, Building Blocks, Cars &amp; Chess</p>
+              <span class="collection-cta">Shop Toys →</span>
+            </div>
+          </button>
+
+          <button type="button" class="collection-banner" data-jump-cat="clothes">
+            <img src="cotton-tshirt.jpg" alt="V-MART Fashion and Clothes Section" loading="lazy" />
+            <div class="collection-overlay collection-overlay--wine">
+              <span class="collection-kicker">New Arrivals</span>
+              <h3>👕 Clothes Section</h3>
+              <p>Cotton Tees, Denim Jeans, Kurtas &amp; Sneakers</p>
+              <span class="collection-cta">Shop Clothes →</span>
+            </div>
+          </button>
+
+          <button type="button" class="collection-banner" data-jump-cat="drinks">
+            <img src="store-supermart.jpg" alt="V-MART Drinks and Beverages Section" loading="lazy" />
+            <div class="collection-overlay collection-overlay--burgundy">
+              <span class="collection-kicker">Chilled Zone</span>
+              <h3>🥤 Drinks Section</h3>
+              <p>Orange Juice, Mango Lassi, Iced Coffee &amp; Cola</p>
+              <span class="collection-cta">Shop Drinks →</span>
+            </div>
+          </button>
+
+          <button type="button" class="collection-banner" data-jump-cat="wafers">
+            <img src="stone-pizza.jpg" alt="V-MART Foods and Wafers Section" loading="lazy" />
+            <div class="collection-overlay collection-overlay--gold">
+              <span class="collection-kicker">Snack &amp; Dine</span>
+              <h3>🥨 Foods &amp; Wafers</h3>
+              <p>Potato Wafers, Nachos, Pizza, Noodles &amp; Popcorn</p>
+              <span class="collection-cta">Shop Snacks →</span>
+            </div>
+          </button>
         </div>
       </div>
     </section>
@@ -446,8 +695,8 @@
             </div>
           </div>
           <div class="wide-banner-visual" aria-hidden="true">
-            <img src="images/thick-poha.jpg" alt="" class="wide-photo wide-photo--left" />
-            <img src="images/groundnut-oil.jpg" alt="" class="wide-photo wide-photo--right" />
+            <img src="thick-poha.jpg" alt="" class="wide-photo wide-photo--left" />
+            <img src="groundnut-oil.jpg" alt="" class="wide-photo wide-photo--right" />
           </div>
         </div>
       </div>
@@ -518,9 +767,9 @@
             </div>
           </div>
           <div class="big-promo-collage" aria-hidden="true">
-            <img src="images/haldi-powder.jpg" alt="" class="collage-card collage-card--1" />
-            <img src="images/mustard-oil.jpg" alt="" class="collage-card collage-card--2" />
-            <img src="images/kabuli-chana.jpg" alt="" class="collage-card collage-card--3" />
+            <img src="haldi-powder.jpg" alt="" class="collage-card collage-card--1" />
+            <img src="mustard-oil.jpg" alt="" class="collage-card collage-card--2" />
+            <img src="kabuli-chana.jpg" alt="" class="collage-card collage-card--3" />
           </div>
         </div>
       </div>
@@ -552,7 +801,7 @@
 
         <div class="parchi-pad">
           <div class="parchi-pad-header">
-            <span class="parchi-pad-title">📝 Varun Kirana — Order Slip</span>
+            <span class="parchi-pad-title">📝 V-MART — Quick Order Slip</span>
             <span class="parchi-pad-date" id="parchiDate">Today</span>
           </div>
           <form id="parchiForm" class="parchi-form">
@@ -592,8 +841,8 @@
     <section class="why-section" id="why-us">
       <div class="container">
         <div class="section-head section-head--center">
-          <span class="section-kicker">The Varun Promise</span>
-          <h2 class="section-title">Why Families Trust Our Store</h2>
+          <span class="section-kicker">The V-MART Promise</span>
+          <h2 class="section-title">Why Families Trust V-MART</h2>
         </div>
 
         <div class="pillars-grid">
@@ -644,7 +893,7 @@
                 <div class="rating-big-stars" aria-label="4.9 out of 5 stars">★★★★★</div>
                 <p class="rating-total-count" id="totalRatingsCount">Based on 1,284 verified orders</p>
               </div>
-              <span class="rating-badge-top">🏆 Top Rated Kirana</span>
+              <span class="rating-badge-top">🏆 Top Rated Superstore</span>
             </div>
 
             <div class="rating-bars" id="ratingBars">
@@ -659,7 +908,7 @@
           <!-- Interactive Rate Us Card -->
           <form class="rate-us-card" id="reviewForm">
             <h3>Rate Your Experience</h3>
-            <p>Ordered from Varun Kirana Store recently? Share your feedback with neighbors.</p>
+            <p>Shopped at V-MART recently? Share your feedback with neighbors.</p>
             <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Choose star rating">
               <button type="button" class="star-pick-btn is-lit" data-star="1" aria-label="1 star">★</button>
               <button type="button" class="star-pick-btn is-lit" data-star="2" aria-label="2 stars">★</button>
@@ -705,13 +954,38 @@
       </div>
     </section>
 
+    <!-- V-MART Store & 3D Product Images Gallery Section -->
+    <section class="gallery-section" id="gallery" aria-label="V-MART Store and Product Images Gallery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Inside V-MART Superstore</span>
+            <h2 class="section-title">Store &amp; 3D Product Images</h2>
+            <p class="section-subtitle">Tour our V-MART aisles, fresh produce racks, and 3D product highlights before ordering.</p>
+          </div>
+
+          <div class="gallery-tabs" id="galleryTabs" role="tablist" aria-label="Filter gallery images">
+            <button type="button" class="gallery-tab is-active" data-gallery-cat="all" role="tab" aria-selected="true">All Images (16)</button>
+            <button type="button" class="gallery-tab" data-gallery-cat="store" role="tab" aria-selected="false">🏪 Store Tour</button>
+            <button type="button" class="gallery-tab" data-gallery-cat="grocery" role="tab" aria-selected="false">🌾 Grocery &amp; Spices</button>
+            <button type="button" class="gallery-tab" data-gallery-cat="lifestyle" role="tab" aria-selected="false">🧸 Toys &amp; Fashion</button>
+            <button type="button" class="gallery-tab" data-gallery-cat="fresh" role="tab" aria-selected="false">🍎 Fruits &amp; Snacks</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
     <!-- Store Info & Contact -->
     <section class="store-info-section" id="visit-store">
       <div class="container store-card">
         <div class="store-details">
-          <span class="section-kicker">Visit or Call Us</span>
-          <h2 class="section-title">Varun Kirana &amp; Provision Store</h2>
-          <p class="store-tagline">Serving fresh groceries &amp; warm neighborhood hospitality since 1998.</p>
+          <span class="section-kicker">Visit or Call V-MART</span>
+          <h2 class="section-title">V-MART Flagship Superstore</h2>
+          <p class="store-tagline">Serving fresh fruits, groceries, clothes, toys &amp; daily snacks since 1998.</p>
 
           <ul class="store-meta-list">
             <li>
@@ -732,7 +1006,7 @@
               <span class="meta-icon" aria-hidden="true">📞</span>
               <div>
                 <strong>Phone &amp; WhatsApp Orders</strong>
-                <span>+91 98765 43210 • varunkiranastore@example.com</span>
+                <span>+91 98765 43210 • vmartstore@example.com</span>
               </div>
             </li>
           </ul>
@@ -754,17 +1028,17 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <strong>Varun Kirana Store</strong>
-        <p>Fresh grains, spices &amp; daily essentials for every household. Built with care for fast desktop &amp; mobile shopping.</p>
+        <strong>V-MART Superstore</strong>
+        <p>Fresh fruits, daily groceries, kids toys, clothes, chilled drinks, foods &amp; wafers — delivered fast to your doorstep.</p>
       </div>
       <div class="footer-links">
-        <a href="#catalog">Groceries</a>
-        <a href="#ration-packs">Ration Packs</a>
-        <a href="#parchi">Quick Parchi</a>
+        <a href="#catalog">Shop All</a>
+        <a href="#ration-packs">Combos</a>
+        <a href="#parchi">Quick Slip</a>
         <a href="#visit-store">Contact</a>
       </div>
       <div class="footer-copy">
-        <span>© <span id="currentYear">2026</span> Varun Kirana Store. All rights reserved.</span>
+        <span>© <span id="currentYear">2026</span> V-MART Superstore. All rights reserved.</span>
       </div>
     </div>
   </footer>
@@ -806,7 +1080,7 @@
   >
     <div class="cart-drawer-header">
       <div>
-        <h2 id="cartTitle">Your Kirana Basket</h2>
+        <h2 id="cartTitle">Your V-MART Basket</h2>
         <p class="cart-subtitle" id="cartItemSummary">0 items selected</p>
       </div>
       <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Close basket">✕</button>
@@ -871,7 +1145,7 @@
   <div class="modal-backdrop" id="checkoutBackdrop" hidden>
     <div class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
       <div class="modal-header">
-        <h2 id="checkoutTitle">Complete Your Kirana Order</h2>
+        <h2 id="checkoutTitle">Complete Your V-MART Order</h2>
         <button type="button" class="icon-close-btn" id="closeCheckoutBtn" aria-label="Close checkout">✕</button>
       </div>
 
@@ -946,6 +1220,36 @@
         <!-- Populated dynamically by script.js -->
       </div>
     </div>
+  </div>
+
+  <!-- Gallery Image Lightbox Modal -->
+  <div class="modal-backdrop" id="galleryLightboxBackdrop" hidden>
+    <div class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="galleryLightboxTitle">
+      <button type="button" class="icon-close-btn qv-close-btn" id="closeLightboxBtn" aria-label="Close image preview">✕</button>
+      <div class="lightbox-img-wrap">
+        <img id="galleryLightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-meta">
+        <div>
+          <span class="product-cat-label" id="galleryLightboxTag">Store Tour</span>
+          <h3 id="galleryLightboxTitle">V-MART Superstore</h3>
+          <p id="galleryLightboxSub">Explore shelves, produce, and daily deals.</p>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="galleryLightboxJumpBtn">Shop This Section →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Live Mini-Cart Bar -->
+  <div class="floating-mini-cart" id="floatingMiniCart" hidden>
+    <div class="mini-cart-info">
+      <span class="mini-cart-dot" aria-hidden="true">🛒</span>
+      <div>
+        <strong id="miniCartSummary">0 items</strong>
+        <span id="miniCartSub">Ready for 20-min drop</span>
+      </div>
+    </div>
+    <button type="button" id="miniCartOpenBtn" class="btn btn-cream btn-sm">View Basket →</button>
   </div>
 
   <!-- Toast Notification -->
